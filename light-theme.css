@@ -1,0 +1,184 @@
+/* Akaora Inventory — V4 / Light Edition
+   Complete marketing-site light palette, while preserving original dark app captures.
+   Overrides V3 design without changing gallery, booking or navigation behaviour. */
+:root{
+  color-scheme:light;
+  --navy:#20263a;--navy2:#333955;--accent:#6840dc;
+  --orange:#6940da;--orange2:#8e6cf2;--blue:#6840dc;
+  --text:#20263b;--muted:#606b83;--bg:#fafbff;--card:#fff;
+  --line:#e6e6f2;--soft:#f4f2fd;--shadow:0 15px 48px rgba(44,36,93,.07);
+  --violet:#6c46e8;--violet2:#8f6df3;--violet-soft:#f0ebff;
+  --deep:#20263b;--orange-real:#f59a25;
+}
+html,body{background:#fafbff!important;color:#20263b!important}
+body{background-image:none!important}
+h1,h2,h3,h4,h5,h6{color:#20263b}
+.muted,.lead.dark,.section-head>p,.section-intro>p,.device-heading>p,
+.experience-text>p,.audience-right>p{color:#616c81!important}
+.section-head h2,.section-intro h2,.device-heading h2,.real-media-heading h2{color:#20263b!important}
+.section-kicker,.eyebrow.dark,.offer-kicker{color:#6d44dd!important}
+.accent-type{color:#6c46e8!important}
+.text-action,.text-link{color:#6240d0!important}
+/* White, sticky navigation with readable active state */
+.site-header,.site-header.scrolled{background:rgba(255,255,255,.96)!important;border-bottom:1px solid #e9e6f4!important;box-shadow:0 5px 22px rgba(35,32,72,.055)!important}
+.brand b,.site-header .brand b{color:#22283c!important}
+.brand em,.site-header .brand em{color:#7046dc!important}
+.site-header .nav-links a{color:#575e73!important}
+.site-header .nav-links a:hover,.site-header .nav-links a.active{color:#6037cb!important;background:#f0eaff!important}
+.site-header .nav-links .book-nav,.nav-links .book-nav,.book-nav{color:#fff!important;background:#6b43e1!important;border-color:#6b43e1!important;box-shadow:0 8px 23px rgba(101,60,209,.17)!important}
+.site-header .nav-links .book-nav:hover{background:#5832c1!important}
+.menu-btn{border-color:#e3dff3!important;background:#f6f3ff!important}
+.menu-btn span{background:#312a54!important}
+@media(max-width:1130px){
+  .site-header .nav-links{background:#fff!important;border:1px solid #e8e4f3!important;box-shadow:0 24px 55px rgba(39,35,70,.15)!important}
+  .site-header .nav-links a.active,.site-header .nav-links a:hover{background:#f0eaff!important;color:#6037cb!important}
+}
+/* Buttons */
+.btn.primary,.btn-fire,.primary.btn{color:#fff!important;background:#6b43e1!important;border-color:#6b43e1!important;box-shadow:0 11px 23px rgba(91,57,190,.16)!important}
+.btn.primary:hover,.btn-fire:hover{background:#5731be!important;border-color:#5731be!important}
+.btn.secondary,.btn-outline,.btn.secondary.dark{color:#5635bb!important;background:#fff!important;border:1px solid #d8cdec!important}
+.btn.secondary:hover,.btn-outline:hover{background:#f3effe!important;border-color:#b8a6e8!important}
+/* Bright home hero / restrained lavender accents */
+.home-hero{background:radial-gradient(ellipse at 72% 37%,rgba(203,191,255,.36),transparent 50%),linear-gradient(125deg,#fff 0%,#faf9ff 55%,#f3f0ff 100%)!important;color:#20263b!important}
+.home-hero h1,.home-hero h1 strong{color:#22253c!important}
+.home-hero h1 .gradient-word{background:linear-gradient(110deg,#6c40dc,#885ef0 73%,#af85ff)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+.home-hero .period{color:#fa992c!important}
+.hero-orb-one{background:rgba(176,151,246,.2)!important}.hero-orb-two{background:rgba(253,173,88,.09)!important}
+.hero-label{color:#613bd1!important;background:#f1eaff!important;border-color:#e0d3fc!important}
+.hero-description{color:#606980!important}
+.hero-trust{color:#535d70!important;border-top:1px solid #e7e2f2!important}
+.hero-trust svg,.hero-label svg{stroke:#7850e4!important;color:#7850e4!important}
+.stage-halo{background:radial-gradient(circle,rgba(199,181,255,.28),rgba(255,255,255,.04) 53%,transparent 70%)!important;border-color:#e9dffc!important;box-shadow:0 0 0 44px rgba(174,146,248,.025)!important}
+.stage-grid{background:linear-gradient(rgba(103,69,192,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(103,69,192,.11) 1px,transparent 1px)!important;background-size:50px 50px!important}
+.stage-product{background:#fff!important;box-shadow:0 30px 72px rgba(79,56,147,.17),inset 0 0 0 1px #ede6ff!important}
+.stage-float{color:#242b42!important;background:#fff!important;border:1px solid #e3dcf8!important;box-shadow:0 12px 35px rgba(63,50,120,.10)!important}
+.stage-float strong{color:#252a40!important}.stage-float small{color:#637086!important}.stage-float svg{color:#744be2!important}
+.stage-caption{color:#69718c!important}
+.hero-bottom-line{background:#f7f4ff!important;border-color:#e8e3f6!important}
+.hero-bottom-line .container{color:#666b85!important}
+.ribbon{background:#6b43de!important;color:#fff!important}
+.ribbon-track b,.ribbon-icon{color:#f1dcff!important;stroke:#f1dcff!important}
+/* Consistent light alternating sections */
+.showcase-section,.device-section,.real-media-section,.light-section,.product-section,.content-block,.section.content-block,.feature-preview,.offer-section,.inner-cta-section{background:#fafbff!important}
+.experience-section,.audience-section,.home-app-showcase,.app-explorer,.download-screen-section{background:linear-gradient(145deg,#f6f3ff,#fdfcff 60%,#f2edff)!important;color:#20263b!important}
+.audience-section:after{background:radial-gradient(circle,rgba(186,166,252,.19),transparent 68%)!important}
+.audience-tags span{color:#313a52!important;background:#fff!important;border:1px solid #e7dff6!important}
+.audience-tags svg{color:#714de3!important}
+/* Cards and feature groups */
+.bento,.feature-card,.support-card,.app-feature-cards div,.usecase-grid div,.mini-feature-list span,.steps div{background:#fff!important;color:#242b42!important;border:1px solid #e8e6f2!important;box-shadow:0 7px 25px rgba(47,38,98,.035)!important}
+.bento-machine,.bento-small,.bento-lilac,.bento-dark{background:#fff!important;color:#20263b!important}
+.bento p,.feature-card p,.support-card p,.bento-dark p,.experience-rows small,.machine-feature-grid p{color:#626d83!important}
+.bento h3,.feature-card h3,.support-card h3,.bento-dark h3{color:#21283c!important}
+.bento-index{color:#8d8ca4!important}
+.bento-icon,.svgbox,.row-icon,.mini-feature-list span>svg{background:#f0ebff!important;color:#6d43df!important}
+.bento-icon svg,.svgbox svg,.mini-feature-list svg,.app-feature-cards svg,.usecase-grid svg{color:#7247e1!important;stroke:#7247e1!important}
+.bento-real-screen{border-color:#ded7f2!important}
+.experience-visual{background:#f5f2ff!important;border:1px solid #e6dff6!important}
+.experience-glow{background:radial-gradient(circle,rgba(165,135,249,.20),transparent 70%)!important}
+.experience-note,.experience-rows small{color:#6a7286!important}
+.experience-rows>div{border-color:#e6e2f0!important}
+.device-aside-copy,.machine-content,.price-info,.download-layout,.download-panel,.booking-form,.booking-product,.contact-address-card{background:#fff!important;color:#232940!important;border:1px solid #e6e3ef!important;box-shadow:0 10px 36px rgba(53,43,113,.045)!important}
+.device-aside-copy .eyebrow{color:#6c41d9!important}
+.device-aside-copy p,.real-media-section .real-media-heading>p{color:#657087!important}
+.device-photo,.device-mini,.proof-shot,.gallery-grid img,.machine-gallery-updated img,.real-shop-photo,.product-board,.app-preview,.machine-image,.workflow-photo{background:#f3f4fa!important;border-color:#e7e7ef!important}
+.photo-label,.photo-mark{color:#293047!important;background:#fff!important;border-color:#e5def5!important}
+.proof-shot figcaption,.real-shop-photo figcaption{color:#fff!important;background:rgba(36,32,61,.87)!important}
+/* Promotional price, light but still visually emphasized */
+.offer-panel{color:#232942!important;background:linear-gradient(115deg,#f5f0ff,#ede5ff)!important;border:1px solid #e1d5f8!important;box-shadow:0 23px 60px rgba(70,54,151,.08)!important}
+.offer-panel h2{color:#20263b!important}
+.offer-panel-left>p{color:#5e6681!important}
+.offer-panel-price{color:#fff!important;background:radial-gradient(circle at 50% 30%,#9c77fd,#7045dd 71%,#5d30c8)!important}
+.offer-panel-price strong,.offer-panel-price p,.offer-panel-price small{color:#fff!important}
+/* Compact subpage titles - no tall dark banner */
+.page-hero{min-height:0!important;background:linear-gradient(113deg,#fcfbff,#f5f2ff 68%,#f0eafd)!important;border-bottom:1px solid #e7e0f4!important}
+.page-hero h1{color:#21273d!important}
+.page-hero .lead{color:#616a80!important}
+.page-hero .eyebrow.dark{background:#efe8ff!important;border-color:#dfd1fa!important;color:#6541ce!important}
+.page-hero-media{background:#fff!important;border:1px solid #e4dcf6!important}
+.page-hero-media.screen{background:#ede9fb!important}
+.page-hero-media.screen img{border-color:#ece7ff!important}
+/* Billing machine, comparison, prices, bookings */
+.machine-feature-grid div{background:#f7f5fd!important;border:1px solid #e9e3f4!important}
+.price-card,.booking-offer{color:#242940!important;background:linear-gradient(145deg,#f6f2ff,#ece6ff)!important;border:1px solid #dfd4f8!important}
+.price-card h2,.price-card h3,.booking-offer h2,.booking-offer h3{color:#27243d!important}
+.price-card strong,.booking-offer strong{color:#6941d6!important}
+.price-card span,.booking-offer span,.booking-offer em{color:#6a46ce!important}
+.booking-form label,.booking-form h2,.price-info h2,.download-layout h2{color:#242b42!important}
+.booking-form input,.booking-form select,.booking-form textarea{background:#fbfaff!important;border-color:#dfdbea!important;color:#22283d!important}
+.booking-form input::placeholder,.booking-form textarea::placeholder{color:#8990a2!important}
+.booking-form input:focus,.booking-form select:focus,.booking-form textarea:focus{border-color:#8052e2!important;box-shadow:0 0 0 4px rgba(125,76,226,.10)!important}
+.booking-product img{background:transparent!important}
+.notice{background:#f2edff!important;border:1px solid #e2d6fb!important;color:#4f3c93!important}
+.download-panel .download-info-grid div,.download-feature-strip div{background:#f9f8fe!important;border-color:#e7e3f2!important}
+.faq-list details,.faq-list details[open]{background:#fff!important;border:1px solid #e6e3f1!important;box-shadow:none!important;color:#22283b!important}
+.faq-list summary{color:#212740!important}.faq-list details[open]{background:#fcfaff!important}
+.faq-list summary:after{color:#794bdf!important}
+.faq-list p,.contact-address-card p{color:#677087!important}
+.compare-product.akaora-side,.akaora-side{background:linear-gradient(140deg,#f1eaff,#e9dfff)!important;color:#22283b!important;border:1px solid #dcd0f5!important}
+.compare-product.ezo-side,.ezo-side{background:#fff!important;color:#293146!important;border:1px solid #e6e6ef!important}
+.compare-product h2,.compare-product h3,.compare-product p{color:#252b41!important}
+.vs-badge{background:#7146db!important;color:#fff!important}
+.table-wrap{background:#fff!important;border-color:#e6e4ef!important}
+.table-wrap th,th{background:#ede8fa!important;color:#25283e!important}
+.table-wrap th:nth-child(3),th:nth-child(3){background:#e3d8ff!important;color:#5330b9!important}
+.table-wrap td,td{color:#293046!important}
+.table-wrap td:nth-child(3),td:nth-child(3){background:#f5f0ff!important;color:#5431be!important}
+/* Screenshot explorer: light outer UI, unchanged actual screenshot imagery */
+.app-explorer-top p,.home-app-head p{color:#637085!important}
+.app-explorer-note{color:#5e3bc4!important;background:#eee9fc!important;border-color:#dfd5f5!important}
+.app-explorer-note svg{stroke:#6e4ade!important}
+.app-explorer-shell{background:#fff!important;border:1px solid #e3dff1!important;box-shadow:0 20px 60px rgba(50,42,112,.085)!important}
+.explorer-rail{background:#f8f6ff!important;border-color:#e6e0f5!important}
+.screen-tab{color:#59627b!important}
+.screen-tab svg{stroke:#8268c5!important}
+.screen-tab:hover{background:#ece6fc!important;color:#4f32b3!important}
+.screen-tab.active{color:#fff!important;background:linear-gradient(110deg,#673bd4,#8056e9)!important;border-color:#673bd4!important}
+.screen-tab.active svg{stroke:#fff!important}
+.explorer-main{background:linear-gradient(115deg,#fff,#faf9ff)!important}
+.explorer-aura{background:radial-gradient(ellipse,rgba(170,145,247,.24),rgba(170,145,247,.04) 54%,transparent 70%)!important}
+.explorer-copy h3{color:#20263b!important}
+.explorer-copy p{color:#627087!important}
+.screen-index{color:#6c43d9!important}
+.round-control{background:#f0ebff!important;border-color:#ded5f4!important;color:#5834bb!important}
+.round-control:hover{background:#e2d8ff!important}
+.view-full-screen{color:#5f39cb!important}
+.screen-thumb{background:#fff!important;border-color:#e5e1f1!important;color:#5e677e!important}
+.screen-thumb:hover{border-color:#8865e5!important}
+.screen-thumb.active{border-color:#6d45d9!important;box-shadow:0 0 0 1px #6d45d9!important}
+.app-full-modal{background:#fff!important;color:#22283e!important;border-color:#e1d8f5!important}
+.app-full-modal p{color:#5f6d82!important}
+.app-full-modal .modal-close{background:#f0eaff!important;color:#5431b9!important;border-color:#e1d7f6!important}
+.home-app-card{background:#fff!important;border:1px solid #e6e2f2!important;box-shadow:0 12px 34px rgba(60,43,120,.05)!important}
+.home-app-device{background:radial-gradient(ellipse at 50% 63%,rgba(194,179,255,.3),transparent 66%)!important}
+.home-app-card-copy{background:#fff!important;border-top-color:#e9e5f1!important}
+.home-app-card-copy h3{color:#242a40!important}.home-app-card-copy p{color:#657087!important}
+.home-app-card-copy span{color:#6942d6!important}
+.feature-preview{background:#fafbff!important}
+.feature-screens figure{background:#fff!important;border:1px solid #e6e1f1!important}
+.feature-screens figcaption{color:#333a52!important}
+.download-screen-wrap p{color:#637087!important}
+/* Common ending CTA: no dark island, even near footer */
+.inner-cta-section{background:#fafbff!important}
+.inner-cta{color:#20273e!important;background:linear-gradient(105deg,#f2edff,#e9e0fc)!important;border:1px solid #ded4f2!important}
+.inner-cta h2{color:#22283d!important}
+.inner-cta p{color:#606a80!important}
+.inner-cta .section-kicker{color:#6540d1!important}
+/* Footer completes the light palette */
+.footer{background:#f4f1fb!important;color:#242a42!important;border-top:1px solid #e4dcf1!important}
+.footer:before{background:linear-gradient(90deg,transparent,#9b7deb,transparent)!important}
+.footer h4,.footer-brand strong,.footer strong{color:#272c43!important}
+.footer-brand span{color:#6842d8!important}
+.footer a{color:#626a7f!important}.footer a:hover{color:#5a36c2!important}
+.footer-india p,.office-address p{color:#657084!important}
+.office-address{background:#f1edfa!important;border-color:#e5def2!important}
+.office-address svg{color:#7250d9!important}
+.copyright{color:#717990!important;border-color:#e3dcf0!important}
+/* Keep original app UI images and dark physical phone bezels exactly as supplied. */
+.stage-app-phone,.real-device-frame,.home-app-device img,.feature-screens img,.download-screen-stack img{border-color:#171b2b!important}
+/* Accessible keyboard cues and reduced visual jitter. */
+:focus-visible{outline-color:#7450df!important}
+@media(max-width:600px){
+ .home-hero{background:linear-gradient(150deg,#fff,#f7f3ff)!important}
+ .app-explorer-shell{box-shadow:0 8px 24px rgba(47,39,102,.04)!important}
+ .explorer-rail{border-bottom:1px solid #e6e0f5!important}
+}

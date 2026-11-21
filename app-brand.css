@@ -1,0 +1,243 @@
+/* AKAORA INVENTORY — unified brand system / 2026
+   Official app palette: ink navy, electric violet, amber-orange.
+   Screenshots are genuine captures provided by the product team. */
+:root {
+ --navy: #090e1e; --navy2:#11182d; --accent:#8058ff; --orange:#7a55f7; --orange2:#a28aff;
+ --blue:#825eff;--text:#f4f5ff;--muted:#a8b0ca;--bg:#090e1d;--card:#121a31;
+ --line:rgba(152,159,213,.16);--soft:#131a30;--shadow:0 18px 60px rgba(0,0,0,.24);
+ --violet:#8059ff;--violet2:#ad91ff;--violet-soft:#20183e;--deep:#080c19;
+ --orange-real:#ff971b;
+}
+html{background:#090e1d;scroll-padding-top:74px}
+body{background:#090e1d;color:#f4f5ff}
+body,button,input,select,textarea{font-family:'DM Sans',system-ui,sans-serif}
+::selection{background:#7957ed;color:white}
+:focus-visible{outline-color:#ab93ff!important}
+.section{padding-top:82px;padding-bottom:82px}
+.muted,.lead.dark,.section-head>p,.section-intro>p,.device-heading>p{color:#adb5cc!important}
+h1,h2,h3,h4{color:inherit}
+.section-head h2,.section-intro h2,.device-heading h2,.real-media-heading h2{color:#f4f5ff}
+.section-kicker{color:#b4a0ff}.section-kicker i{background:#8c6cff;box-shadow:0 0 0 4px rgba(132,97,255,.16)}
+.accent-type{color:#a88bff}.eyebrow.dark{color:#beacff!important}
+.text-action,.text-link{color:#bba8ff!important}
+/* Navigation + official app icon */
+.site-header{background:rgba(7,12,27,.93);border-bottom:1px solid rgba(158,161,211,.12);box-shadow:0 1px 0 rgba(255,255,255,.02)}
+.site-header.scrolled{box-shadow:0 10px 36px rgba(2,4,13,.45)}
+.site-header .nav{min-height:68px}
+.site-header .brand img{width:43px;height:43px;object-fit:cover;border-radius:13px;background:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+.brand b{color:#fff}.brand em{color:#aa90ff!important;letter-spacing:.19em}
+.site-header .nav-links a{color:#b4bdd4}
+.site-header .nav-links a:hover,.site-header .nav-links a.active{color:#fff;background:rgba(133,100,253,.17)!important}
+.site-header .nav-links .book-nav,.nav-links .book-nav,.book-nav{background:#835cff!important;color:#fff!important;box-shadow:0 8px 24px rgba(107,65,229,.25);border:1px solid #9576ff!important}
+.site-header .nav-links .book-nav:hover{background:#9e7dff!important}
+/* Buttons: no artificial gradients, consistent semantics */
+.btn.primary,.btn-fire,.primary.btn,.btn.primary{background:#815cff!important;border:1px solid #9876ff!important;color:#fff!important;box-shadow:0 12px 28px rgba(91,53,201,.26)}
+.btn.primary:hover,.btn-fire:hover{background:#9573ff!important;border-color:#af98ff!important}
+.btn.secondary,.btn-outline,.btn.secondary.dark{color:#f1efff!important;background:rgba(139,122,205,.08)!important;border-color:rgba(176,167,223,.27)!important}
+.btn.secondary:hover,.btn-outline:hover{background:rgba(142,110,255,.15)!important;border-color:#8060d7!important}
+/* Home page typography, nav, product visuals */
+.home-hero{background:radial-gradient(ellipse at 67% 52%,rgba(77,45,164,.23),transparent 48%),linear-gradient(128deg,#070b19,#0a1230 60%,#0d1131)!important;color:#fff}
+.hero-orb-one{background:rgba(125,80,255,.22)}.hero-orb-two{background:rgba(64,78,197,.16)}
+.hero-label{color:#ded3ff;background:rgba(132,101,250,.10);border-color:rgba(158,131,251,.24)}
+.hero-inline-logo{width:27px;height:27px;object-fit:cover;border-radius:8px;flex:0 0 auto}
+.hero-label svg,.hero-trust svg{color:#ad92ff!important;stroke:#b69cff!important}
+.live-dot{background:#8e6bff;box-shadow:0 0 0 5px rgba(125,88,255,.17)}
+.home-hero h1 .gradient-word{background:linear-gradient(95deg,#bcacff,#835bff 65%,#dbbfff)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+.home-hero .period{color:#ffae54}.hero-description{color:#b3bcda}
+.stage-halo{background:radial-gradient(circle,rgba(129,93,250,.17),rgba(255,255,255,.02) 52%,transparent 68%);border-color:rgba(155,135,230,.13)}
+.stage-grid{background:linear-gradient(rgba(140,107,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(140,107,255,.09) 1px,transparent 1px);background-size:50px 50px}
+.stage-app-phone{background:#060b15;border-color:#3a3254}
+.stage-float{background:#161e37;color:#faf9ff;border:1px solid rgba(161,141,226,.27)}
+.stage-float svg{color:#a98dff}.stage-float small{color:#aab0c8}
+.hero-bottom-line{background:#080e1e}.hero-bottom-line .container{color:#9fa9c1}
+.ribbon{background:#774ef3;color:#fff}.ribbon-track b{color:#d1bbff}.ribbon-icon{color:#eee5ff!important;stroke:#eae1ff!important}
+/* Make every surface part of one cohesive night-mode design */
+.showcase-section,.device-section,.real-media-section,.light-section,.product-section,.content-block,.section.content-block,.real-media-section,.feature-preview{background:#0a1022!important}
+.experience-section,.audience-section,.home-app-showcase,.app-explorer,.download-screen-section{background:linear-gradient(150deg,#0d1430,#10142a 65%,#12102e)!important}
+.audience-section:after{background:radial-gradient(circle,rgba(109,76,222,.17),transparent 68%)}
+.audience-right>p,.experience-text>p{color:#b2bad2}
+.audience-tags span{background:rgba(143,110,250,.1);border:1px solid rgba(143,110,250,.24)}
+.audience-tags svg{color:#ab92ff}.audience-right .text-action{color:#c3b1ff}
+/* Cards / grouped sections / copy */
+.bento,.feature-card,.support-card,.app-feature-cards div,.usecase-grid div,.mini-feature-list span,.steps div{background:#141b34!important;color:#f2f1ff!important;border:1px solid rgba(161,149,230,.16)!important;box-shadow:none!important}
+.bento-machine,.bento-small,.bento-lilac{background:#141b34!important}
+.bento-dark{background:#201a3a!important}
+.bento p,.feature-card p,.support-card p,.bento-dark p,.experience-rows small,.machine-feature-grid p{color:#abb6d0!important}
+.bento-index{color:#9a94bc}
+.bento-icon{background:rgba(147,107,255,.18)!important;color:#b49bff!important}
+.bento-icon svg,.svgbox svg,.mini-feature-list svg,.app-feature-cards svg,.usecase-grid svg{color:#ad90ff!important}
+.bento-real-screen{border-color:#4b3c81}
+.experience-visual{background:#171d35;border:1px solid rgba(149,125,225,.19)}
+.experience-glow{background:radial-gradient(circle,rgba(121,89,232,.3),transparent 70%)}
+.experience-note{color:#bac1da}.experience-rows>div{border-color:rgba(152,144,200,.17)}
+.experience-rows small{color:#9faac7!important}
+.device-photo,.device-mini,.proof-shot,.gallery-grid img,.machine-gallery-updated img,.real-shop-photo,.product-board,.app-preview,.machine-image{background:#171c35!important;border-color:rgba(152,143,215,.18)!important}
+.device-aside-copy,.machine-content,.price-info,.download-layout,.download-panel,.booking-form,.booking-product,.contact-address-card{background:#151b32!important;color:#f6f5ff;border:1px solid rgba(161,151,221,.18)!important;box-shadow:none!important}
+.device-aside-copy .eyebrow{color:#b9a5ff}.device-aside-copy p{color:#adb5ca}
+.real-media-section .real-media-heading>p{color:#abb5ce}
+.proof-shot figcaption,.photo-label,.photo-mark{background:#211b3d;color:#ede8ff;border-color:rgba(164,143,242,.27)}
+.real-shop-photo figcaption{background:#141b31}
+/* Home offer panel - violet stage with tasteful orange logo detail */
+.offer-section{background:#080e1c}.offer-panel{background:linear-gradient(120deg,#171b36,#1e1642)!important;border:1px solid rgba(149,116,243,.23)!important;box-shadow:0 25px 70px rgba(0,0,0,.18)}
+.offer-panel-left>p{color:#b8c1d8}.offer-panel-price{background:radial-gradient(circle at 50% 30%,#aa89ff,#8458f0 70%,#7043dd)!important;color:#fff}
+.offer-panel-price strong{color:#fff}.offer-panel-price p,.offer-panel-price small{color:#f2eaff}
+.offer-kicker{color:#c5b5ff}
+/* Inner page intro is always compact, colored like the app */
+.page-hero{padding:22px 0!important;min-height:0!important;background:linear-gradient(112deg,#0b1228,#111b3b 70%,#17113b)!important;border-bottom:1px solid rgba(143,137,226,.17)!important;text-align:left!important}
+.page-hero .container.narrow{min-height:158px!important}
+.page-hero h1{color:#f6f4ff!important;font-size:clamp(1.95rem,3vw,2.85rem)!important;letter-spacing:-.052em!important}
+.page-hero .lead{color:#afbad3!important;font-size:13px!important}
+.page-hero .eyebrow.dark{background:rgba(131,93,248,.15)!important;border-color:rgba(154,121,255,.3)!important}
+.page-hero-media{background:#141b36!important;border:1px solid rgba(154,136,235,.25)!important}
+.page-hero-media.screen{background:radial-gradient(circle at 50% 50%,#25204f,#121b35)!important}
+.page-hero-media.screen img{height:160px!important;max-width:100%;border:3px solid #18162b;object-fit:cover;object-position:top}
+.page-hero-media img:not(.app-screenshot){mix-blend-mode:normal!important}
+.page-hero+section.section{padding-top:65px!important}
+/* Cards and form details */
+.machine-feature-grid div{background:#1b213b!important;border-color:rgba(166,149,225,.2)!important}
+.gallery-grid img,.machine-gallery-updated img{background:#e8e7f1!important}
+.price-card,.booking-offer{background:linear-gradient(145deg,#1a1a39,#2a1e55)!important;border:1px solid rgba(174,151,249,.25)!important}
+.price-card span,.booking-offer span,.booking-offer em{color:#d1c3ff!important}.price-card strong,.booking-offer strong{color:#c4aeff!important}
+.booking-form label,.booking-form h2,.price-info h2,.download-layout h2{color:#f6f5ff}
+.booking-form input,.booking-form select,.booking-form textarea{background:#0d152b!important;border-color:#34314f!important;color:#fff!important}
+.booking-form input::placeholder,.booking-form textarea::placeholder{color:#8e96b0}
+.booking-form input:focus,.booking-form select:focus,.booking-form textarea:focus{box-shadow:0 0 0 4px rgba(130,91,255,.16)!important;border-color:#8a70f4!important}
+.faq-list details{background:#151b32!important;border:1px solid rgba(162,143,219,.21)!important;box-shadow:none!important;color:#f5f5ff}
+.faq-list details[open]{background:#1a1d39!important}.faq-list summary:after{color:#b8a3ff}
+.faq-list p,.contact-address-card p{color:#b0b9ce}
+/* Footer */
+.footer{background:#070b16!important;color:#fff;border-top:1px solid rgba(156,135,232,.15)}
+.footer:before{background:linear-gradient(90deg,transparent,#855cff,transparent)}
+.footer-brand img{background:#fff}.footer-brand span{color:#ad91ff}.footer a{color:#a9b4ce}.footer a:hover{color:#cfbcff}
+.office-address{border-color:rgba(153,137,214,.12)}.office-address svg{color:#b69cff}
+/* App explorer: actual screenshots as first-class product content */
+.app-explorer{overflow:hidden;isolation:isolate}
+.app-explorer-top,.home-app-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,410px);align-items:end;gap:45px;margin-bottom:34px}
+.app-explorer-top h2,.home-app-head h2{font-size:clamp(2.2rem,4.25vw,4rem);margin:14px 0 17px;line-height:1.11}
+.app-explorer-top p,.home-app-head p{color:#adb8d3;font-size:14px;line-height:1.75;max-width:570px}
+.app-explorer-note{display:flex;align-items:center;justify-self:end;gap:9px;color:#c7b7ff;background:rgba(140,112,245,.10);border:1px solid rgba(140,112,245,.26);padding:12px 15px;border-radius:12px;font-size:11px;font-weight:750}
+.app-explorer-note svg{width:17px;height:17px;stroke:#ae94ff}
+.app-explorer-shell{display:grid;grid-template-columns:220px minmax(0,1fr);gap:0;min-height:615px;border:1px solid rgba(161,140,240,.20);background:linear-gradient(130deg,rgba(22,28,55,.95),rgba(17,21,44,.95));border-radius:26px;box-shadow:0 24px 75px rgba(0,0,0,.13);overflow:hidden}
+.explorer-rail{padding:18px;display:flex;flex-direction:column;gap:6px;background:#0e1429;border-right:1px solid rgba(163,143,241,.15)}
+.screen-tab{font:700 12px/1.3 'DM Sans',sans-serif;cursor:pointer;text-align:left;display:flex;align-items:center;gap:12px;border-radius:12px;padding:13px 11px;background:transparent;color:#acb5cf;border:1px solid transparent;transition:background .2s,color .2s,border .2s}
+.screen-tab svg{height:19px;width:19px;flex:0 0 19px;stroke:#9887d3}
+.screen-tab:hover{color:white;background:rgba(140,112,248,.11)}
+.screen-tab.active{color:white;background:linear-gradient(115deg,#6041c9,#825be6);border-color:rgba(195,179,255,.25);box-shadow:0 9px 20px rgba(77,52,157,.18)}
+.screen-tab.active svg{stroke:#fff}
+.explorer-main{display:grid;grid-template-columns:minmax(240px,1.1fr) minmax(230px,.9fr);align-items:center;gap:24px;padding:20px 34px}
+.explorer-screen-stage{min-height:540px;position:relative;display:flex;justify-content:center;align-items:center}
+.explorer-aura{position:absolute;inset:9% 1%;border-radius:50%;background:radial-gradient(ellipse,rgba(110,71,227,.31),rgba(74,55,172,.07) 50%,transparent 69%);pointer-events:none}
+.real-device-frame{height:510px;width:230px;position:relative;z-index:1;border-radius:33px;border:7px solid #040819;background:#040819;padding:5px;box-shadow:0 23px 60px rgba(0,0,0,.54),0 0 0 1px #66559e;overflow:hidden}
+.real-device-frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:22px}
+.device-camera{position:absolute;z-index:2;left:50%;top:5px;transform:translateX(-50%);width:45px;height:7px;background:#040819;border-radius:0 0 10px 10px;opacity:.7}
+.explorer-copy{align-self:center;padding:5px 0;max-width:345px}
+.screen-index{font-size:10px;font-weight:800;color:#bdaaff;letter-spacing:.16em}
+.explorer-copy h3{font-size:clamp(1.7rem,3vw,2.55rem);margin:18px 0 13px;color:#fff;line-height:1.17}
+.explorer-copy p{color:#b2bdd6;font-size:13px;line-height:1.85}
+.explorer-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:25px}
+.round-control{background:#252244;color:#faf7ff;border:1px solid rgba(171,154,246,.28);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.round-control:hover{background:#5e42c3}.round-control svg{width:19px;height:19px}
+.view-full-screen{border:0;background:transparent;color:#c9b7ff;padding:12px 0 12px 10px;font-size:11px;font-weight:800;display:inline-flex;align-items:center;gap:5px;cursor:pointer}
+.view-full-screen svg{height:15px;width:15px}.view-full-screen:hover{text-decoration:underline}
+.screen-thumb-track{display:flex;gap:12px;overflow-x:auto;padding:19px 2px 5px;scrollbar-color:#5d4a94 transparent;scroll-snap-type:x proximity}
+.screen-thumb{flex:0 0 98px;border:1px solid rgba(162,145,232,.21);border-radius:12px;background:#12182e;padding:5px 5px 11px;color:#a9b2c8;cursor:pointer;scroll-snap-align:start;transition:transform .2s,border-color .2s;text-align:center}
+.screen-thumb:hover{transform:translateY(-3px);border-color:#8267e1}.screen-thumb.active{border-color:#b4a0ff;box-shadow:0 0 0 1px #8a67e7}
+.screen-thumb img{width:100%;aspect-ratio:9/13;object-fit:cover;object-position:top;border-radius:8px}
+.screen-thumb span{display:block;font-weight:700;font-size:10px;padding:7px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-full-modal{position:fixed;max-height:93vh;max-width:min(650px,94vw);border:1px solid #5b488d;background:#0b1122;padding:32px 20px 10px;border-radius:24px;color:#f3f2ff;box-shadow:0 35px 90px rgba(0,0,0,.65);overscroll-behavior:contain}
+.app-full-modal::backdrop{background:rgba(0,0,0,.85);backdrop-filter:blur(12px)}
+.app-full-modal img{display:block;width:auto;height:auto;max-height:75vh;max-width:100%;margin:auto;border-radius:16px}
+.app-full-modal p{font-size:12px;color:#acb3d5;text-align:center;margin:11px 0 4px}
+.app-full-modal .modal-close{position:absolute;top:7px;right:10px;border:1px solid #504577;background:#1c203a;color:#fff;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.app-full-modal .modal-close svg{width:17px;height:17px}
+/* Three real screen snapshots on homepage */
+.home-app-showcase{padding:87px 0 104px}
+.home-app-head{align-items:end}.home-app-head>div:last-child{justify-self:end}.home-app-head .text-action{margin-top:9px}
+.home-app-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.home-app-card{background:linear-gradient(160deg,#151d38,#12172d);border:1px solid rgba(161,144,233,.2);border-radius:25px;overflow:hidden;min-width:0}
+.home-app-device{height:350px;display:flex;justify-content:center;align-items:flex-start;padding-top:26px;background:radial-gradient(ellipse at 50% 68%,rgba(128,87,255,.25),transparent 66%)}
+.home-app-device img{height:420px;width:auto;max-width:80%;object-fit:contain;object-position:top;border:5px solid #040918;border-radius:20px;box-shadow:0 17px 38px rgba(0,0,0,.47);transition:transform .3s}
+.home-app-card:hover .home-app-device img{transform:translateY(-9px)}
+.home-app-card-copy{position:relative;z-index:1;padding:22px 24px 26px;background:#141b34;border-top:1px solid rgba(160,140,220,.16)}
+.home-app-card-copy span{color:#b39dff;font-size:10px;letter-spacing:.14em;font-weight:800}
+.home-app-card-copy h3{margin:11px 0 6px;font-size:20px;line-height:1.25}
+.home-app-card-copy p{color:#acb6d1;font-size:12px;line-height:1.65;margin:0}
+/* Feature page screenshot strip */
+.feature-preview{background:#0e142a!important;padding-top:73px;padding-bottom:80px}
+.feature-screens{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature-screens figure{padding:20px 20px 16px;text-align:center;background:#151c35;border:1px solid rgba(164,145,231,.17);border-radius:20px;min-width:0;margin:0;overflow:hidden}
+.feature-screens img{width:auto;height:235px;max-width:100%;object-fit:cover;object-position:top;border:4px solid #050a16;border-radius:17px;box-shadow:0 13px 32px rgba(0,0,0,.31)}
+.feature-screens figcaption{color:#cbd0e9;font-size:12px;font-weight:750;margin-top:13px}
+/* Download page visual evidence */
+.download-screen-wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px;overflow:hidden;min-height:430px}
+.download-screen-wrap h2{margin:17px 0;font-size:clamp(2.1rem,4vw,3.65rem)}
+.download-screen-wrap p{color:#b1bdd6;margin:0 0 23px;max-width:440px;font-size:14px}
+.download-screen-stack{height:430px;display:flex;align-items:flex-start;justify-content:center;position:relative;gap:0;padding:15px 0}
+.download-screen-stack img{width:170px;height:auto;border:5px solid #080d1c;border-radius:24px;box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.download-screen-stack img:first-child{transform:rotate(-8deg) translate(20px,35px);z-index:2}
+.download-screen-stack img:last-child{transform:rotate(8deg) translate(-12px,-8px);z-index:1}
+/* WhatsApp CTA remains recognizable but not visually dominant */
+.floating-whatsapp{background:#11ad6e!important;color:#fff!important;border-color:rgba(255,255,255,.16)!important}
+/* Responsive / avoid horizontal clipping */
+@media(max-width:1130px){
+ .site-header .nav-links{background:#0b1225;border-color:rgba(165,139,246,.24)}
+ .site-header .nav-links a.active{background:#252045!important}
+ .app-explorer-shell{grid-template-columns:190px minmax(0,1fr)}
+ .explorer-rail{padding:12px}.screen-tab{font-size:11px;padding:12px 8px}
+ .explorer-main{gap:14px;padding:20px}
+}
+@media(max-width:820px){
+ .section{padding-top:62px;padding-bottom:62px}
+ .app-explorer-top,.home-app-head{grid-template-columns:1fr;gap:12px}
+ .app-explorer-note{justify-self:start}
+ .app-explorer-shell{grid-template-columns:1fr;min-height:0}
+ .explorer-rail{display:flex;flex-direction:row;overflow:auto;border-right:0;border-bottom:1px solid rgba(163,143,241,.15);scrollbar-width:thin}
+ .screen-tab{flex:0 0 auto;white-space:nowrap;padding:10px 13px}
+ .explorer-main{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);padding:25px 22px}
+ .explorer-screen-stage{min-height:500px}.real-device-frame{height:445px;width:201px}
+ .home-app-card-copy{padding:17px}.home-app-card-copy h3{font-size:17px}
+ .feature-screens{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .download-screen-stack img{width:140px}
+}
+@media(max-width:600px){
+ .site-header .nav{min-height:62px}
+ .section{padding:55px 0}
+ .page-hero{padding:24px 0!important}.page-hero .container.narrow{min-height:0!important}
+ .page-hero h1{font-size:clamp(1.85rem,8vw,2.38rem)!important}
+ .page-hero .lead{font-size:12px!important}
+ .home-app-showcase{padding-top:59px;padding-bottom:64px}
+ .home-app-head h2,.app-explorer-top h2{font-size:clamp(2rem,10vw,2.75rem)}
+ .home-app-cards{grid-template-columns:1fr;gap:14px}
+ .home-app-device{height:275px}.home-app-device img{height:380px}
+ .home-app-card-copy{padding:21px}
+ .app-explorer-shell{border-radius:18px}
+ .app-explorer-top{margin-bottom:22px}.app-explorer-note{font-size:10px;padding:9px 12px}
+ .explorer-main{display:flex;flex-direction:column;align-items:center;gap:0;padding:16px 15px 24px}
+ .explorer-screen-stage{min-height:460px;width:100%}.real-device-frame{height:440px;width:200px}
+ .explorer-copy{width:100%;max-width:none;text-align:left;padding:0 10px 3px}
+ .explorer-copy h3{margin:10px 0 8px;font-size:1.85rem}.explorer-copy p{font-size:12px}
+ .explorer-controls{margin-top:14px}
+ .screen-thumb{flex-basis:89px}
+ .feature-screens{gap:10px}.feature-screens figure{padding:10px 7px 12px}.feature-screens img{height:195px}
+ .feature-screens figcaption{font-size:10px}
+ .download-screen-wrap{grid-template-columns:1fr;gap:12px;min-height:0}
+ .download-screen-stack{height:275px;overflow:hidden}.download-screen-stack img{width:110px}
+ .screen-thumb-track{gap:8px}
+ .floating-whatsapp span{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){.home-app-device img{transition:none}.home-app-card:hover .home-app-device img{transform:none}}
+/* Final visual QA: remove the previous light strip around shared CTA. */
+.inner-cta-section{background:#0b1023!important;padding-top:26px;padding-bottom:74px}
+.inner-cta{background:linear-gradient(110deg,#151c35,#1c1739)!important;border:1px solid rgba(157,131,235,.24)!important}
+.inner-cta .section-kicker{color:#beadff!important}
+/* Purple monochrome icons (all are actual inline SVGs). */
+.svgbox,.row-icon,.mini-feature-list span>svg{background:#262048!important;color:#c6b3ff!important}
+.svgbox svg,.mini-feature-list svg,.app-feature-cards svg,.usecase-grid svg{color:#a88bff!important;stroke:#a88bff!important}
+.feature-card:hover,.support-card:hover{border-color:#8166d7!important}
+/* The real black machine requires a light photographic plate for contrast. */
+.device-photo,.device-mini,.proof-shot,.real-shop-photo,.workflow-photo,.machine-image,.product-board,.app-preview{background:#e8e9f2!important;border-color:rgba(167,168,223,.34)!important}
+.device-photo img,.device-mini img,.proof-shot img,.real-shop-photo img,.workflow-photo img{mix-blend-mode:multiply}
+.proof-shot figcaption{background:#1e1c3d!important}
+/* Some old utility cards had stale peach icon backplates. */
+.svgbox{border-radius:14px!important}
+.home-app-device img{object-fit:cover;object-position:top}

@@ -1,0 +1,28 @@
+/* AKAORA INVENTORY V5 — real background-free machine photos. */
+/* All PNGs are user-supplied product-photo cutouts; no compositing backdrop. */
+.printer-cutout{mix-blend-mode:normal!important;object-fit:contain!important;object-position:center!important;background:transparent!important;filter:none!important;}
+.stage-product{background:linear-gradient(140deg,#fff,#f6f2ff)!important;border:1px solid #e4dcf8!important;}
+.stage-product .printer-cutout{width:100%!important;height:100%!important;max-height:100%!important;aspect-ratio:auto!important;object-fit:contain!important;transform:none!important;border-radius:0!important;}
+.bento-machine .printer-cutout{object-fit:contain!important;background:transparent!important;}
+.device-photo .printer-cutout,.device-mini .printer-cutout,.proof-shot .printer-cutout,.real-shop-photo .printer-cutout,.workflow-photo .printer-cutout{mix-blend-mode:normal!important;object-fit:contain!important;filter:none!important;}
+.device-photo .printer-cutout,.device-mini .printer-cutout{padding:5px!important;}
+.proof-shot .printer-cutout{max-height:315px;min-height:0;height:100%;padding:14px 15px 35px;}
+.real-shop-photo .printer-cutout,.workflow-photo .printer-cutout{height:200px!important;object-fit:contain!important;padding:14px 20px 35px!important;}
+.machine-image{display:grid;place-items:center;min-height:330px;}
+.machine-image .printer-cutout{display:block;width:min(100%,560px)!important;height:auto!important;max-height:570px!important;object-fit:contain!important;padding:20px;}
+.page-hero-media.device .printer-cutout{object-fit:contain!important;padding:7px;}
+.gallery-grid.machine-gallery-updated .printer-cutout{display:block;width:100%;height:auto;min-height:170px;max-height:280px;aspect-ratio:1.2;object-fit:contain!important;background:linear-gradient(145deg,#fff,#f9f7ff)!important;padding:18px;transition:transform .25s ease,box-shadow .25s ease;}
+.gallery-grid.machine-gallery-updated .printer-cutout:hover{transform:translateY(-3px);box-shadow:0 17px 40px rgba(94,59,171,.13)!important;}
+.compare-product .compare-machine.printer-cutout{height:230px!important;width:100%;object-fit:contain!important;}
+@media(max-width:720px){
+  .machine-image{min-height:260px;}
+  .machine-image .printer-cutout{max-height:420px!important;padding:16px;}
+  .gallery-grid.machine-gallery-updated .printer-cutout{min-height:155px;max-height:210px;padding:12px;}
+  .proof-shot .printer-cutout{min-height:0;max-height:225px;padding:10px 12px 35px;}
+}
+@media(max-width:520px){
+  .stage-product .printer-cutout{transform:none!important;}
+  .bento-machine .printer-cutout{max-height:245px!important;}
+  .gallery-grid.machine-gallery-updated .printer-cutout{min-height:135px;max-height:190px;padding:10px;}
+  .machine-image{min-height:220px;}
+}
